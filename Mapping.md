@@ -3,7 +3,7 @@
 `.org` position in ROM, it is recommended to use it after a .rodata/.code  
 
 `.bss` indicates the address of the bss  
-`.funcmap` allows you to indicate the addresses of variables in functions
+`.funcmap` allows you to indicate the addresses of variables in functions  
 `.funcmap.spm` allows you to indicate the address of the SPM for the functions  
 `.funcmap.lib` the same but for libs  
 `.map.spm` allows you to indicate the address of the SPM  
