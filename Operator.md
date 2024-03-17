@@ -2,8 +2,8 @@ The logical and artimetic operators are:
 `+ - / * %`  
 `& | ^ << >>`  
 
-`compare operators`
-`== != < > <= >=`
+compare operators  
+`== != < > <= >=`  
 With flag carry:  
 `acc ?= 0`  
 `acc?! 0`  
