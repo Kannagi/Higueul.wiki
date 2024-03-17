@@ -11,4 +11,4 @@ With flag carry:
 
 With flag overflow:  
 `acc ?= 1`  
-`acc?! 1`  
+`acc ?! 1`  
