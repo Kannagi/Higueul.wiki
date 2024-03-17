@@ -1,4 +1,4 @@
-`.rodata` and `.code` allows you to choose the address in ROM.
+`.rodata` and `.code` allows you to choose the address in ROM.  
 `.org` position in ROM, it is recommended to use it after a .rodata/.code  
 `.bss` indicates the address of the bss  
 `.funcmap` allows you to indicate the addresses of variables in functions  
