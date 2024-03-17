@@ -8,3 +8,11 @@
 - `proc` is the same as func , but does not end with an automatic return
 
 - `loop` and `while`, it always starts with the keyword `do`
+
+- quotes can be on multiple lines
+
+## Function
+- the number of arguments is limited to 8.
+- the return always writes on the accumulator
+
+
