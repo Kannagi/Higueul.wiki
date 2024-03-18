@@ -8,7 +8,9 @@ Higueul has its own build system, a file named higueul_make.txt
 
 
 `add_file:` allows you to add a file, they are separated by `;`   
-`add_folder:` allows you to add a folder, they are separated by `;`   
+`add_folder:` allows you to add a folder, they are separated by `;`  
+
+`cmd_execute:` allows you to execute a custom order 
 
 `compile_run:` allows you to compile the project, you must then indicate the target:  
 -65816  
@@ -19,4 +21,3 @@ Higueul has its own build system, a file named higueul_make.txt
 -AltairX  
 -RV32  
 
-`cmd_execute:` allows you to execute a custom order
