@@ -8,7 +8,7 @@ For example :
 `vint8x8` `vfloat16x4` `vint32x4` 
 
 You can give what kind of variable you are using:  
-register to indicate that it is a register, you cannot make a table with it.  
-`spm`  
-`lib`  
+`register` to indicate that it is a register, you cannot make a array with it.  
+`spm` allows you to declare variables in a reserved space, all spm variables share the same address, it is defined with `map.spm`  
+`lib` is in the same principle, it is defined with `map.lib`  
 `stack` , to indicate that the variable uses the stack  
