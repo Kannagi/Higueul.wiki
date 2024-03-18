@@ -18,4 +18,6 @@ Example :
 uint8 var,var2;
 spm uint16 var3,var4;
 lib uint32 var5,var6;
+
+register uint32 reg2,reg1;
 ```
