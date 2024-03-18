@@ -2,7 +2,10 @@ The logical and artimetic operators are:
 `+ - / * %`  
 `& | ^ << >>`  
 
-compare operators  
+move operators:  
+`= += -= *= /= %= &= |= ^=`  
+
+compare operators:  
 `== != < > <= >= & &!`  
 
 With flag carry:  
