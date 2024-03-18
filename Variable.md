@@ -21,3 +21,18 @@ lib uint32 var5,var6;
 
 register uint32 reg2,reg1;
 ```
+
+### How to use it
+
+It is not possible to initialize , so do `uint8 var = 0;` is not valid.  
+Variables have a minimum scope of a function (not possible to make a variable with a scope of an if or while for example).  
+
+All variables by default are global, there is no stack.  
+The variables stored in your functions will have the name `function_name.myvariable; ` 
+
+```
+func void test:;
+{
+	uint8 var; //global name is test.var
+}
+```
