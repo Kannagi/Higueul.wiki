@@ -11,6 +11,10 @@
 
 - quotes can be on multiple lines
 
+- variable names can contain `.`  
+
+- variable names starting with `.` are reserved by the compiler don't do it  
+
 ## Function
 - the number of arguments is limited to 8.
 - the return always writes on the accumulator
