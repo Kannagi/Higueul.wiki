@@ -1,7 +1,7 @@
 Assembler is rudimentary, you can access your global variable and label declared in your code, variables must start with @ in your assembly code.  
 
 
-There are special registers directly addressable : 
+There are registers directly addressable :   
 `acc` for the accumulator  
 `bacc` for a second accumulator  
 `idx` for index  
