@@ -13,7 +13,7 @@ You can give what kind of variable you are using:
 `lib` is in the same principle, it is defined with `map.lib`  
 `stack` to indicate that the variable uses the stack  
 
-example :  
+Example :  
 ```C
 uint8 var,var2;
 spm uint16 var3,var4;
