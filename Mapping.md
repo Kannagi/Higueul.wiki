@@ -6,3 +6,12 @@
 `.funcmap.lib` the same but for libs  
 `.map.spm` allows you to indicate the address of the SPM  
 `.map.lib` allows you to indicate the address of the lib  
+
+Example:
+```C
+.map.spm 0x00
+.map.spm 0x80
+
+.code 0x8000
+.org 0
+```
