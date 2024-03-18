@@ -26,4 +26,8 @@ do
 
 }
 while 1 //infinite loop
+
+jump label:;
+
+label:
 ```
