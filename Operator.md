@@ -22,4 +22,15 @@ With flag negate:
 
 With flag zero:  
 `acc ?= 3`  
-`acc ?! 3`  
+`acc ?! 3` 
+
+
+If you use an operator, you can only put two values, otherwise only one with operator moves.
+```
+var += 5;
+var1 = var2 + var3;
+if var1 == 2
+{
+
+}
+```
