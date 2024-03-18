@@ -11,9 +11,9 @@
 
 - quotes can be on multiple lines
 
-- variable names can contain `.`  
+- variable and function names can contain `.`  
 
-- variable names starting with `.` are reserved by the compiler don't do it  
+- variable and function names starting with `.` are reserved by the compiler don't do it  
 
 ## Function
 - the number of arguments is limited to 8.
