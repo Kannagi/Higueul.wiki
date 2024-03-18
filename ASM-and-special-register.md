@@ -7,3 +7,10 @@ add t0,t1,t2
 lb t3,@mavar(zero)
 sub t0,t1,t3
 ";
+
+There are special registers directly addressable : 
+- `acc` for the accumulator  
+- `bacc` for a second accumulator  
+- `idx` for index  
+- `idy` for index  
+- `fapu` for the FPU accumulator  
