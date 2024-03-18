@@ -3,7 +3,7 @@ You have 4 sizes for unsigned types : `uint8` `uint16` `uint32` `uint64`
 
 For floating point numbers you have : `float16` `float32` `float64`  
 
-For vectors, it is `v` `type` `x2` `x4` or `x8`.
+For vectors, it is `v` `type` `x2` `x4` or `x8`.  
 For example :  
 `vint8x8` `vfloat16x4` `vint32x4` 
 
