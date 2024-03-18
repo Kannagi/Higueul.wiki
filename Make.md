@@ -1,6 +1,7 @@
 Higueul has its own build system, a file named higueul_make.txt  
 
-`#` is used as a comment on a line  
+`#` is used as a comment on a line
+
 `options:` allows you to indicate the options  
 - `-cycle` displays the estimated cycle shadow  
 - `-debug` displays debug mode  
