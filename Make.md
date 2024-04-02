@@ -7,13 +7,7 @@ Higueul has its own build system, a file named higueul_make.txt
 - `-debug` displays debug mode  
 - `-asm` create an out.asm file which contains the asm code  
 
-
-`add_file:` allows you to add a file, they are separated by `;`   
-`add_folder:` allows you to add a folder, they are separated by `;`  
-
-`cmd_execute:` allows you to execute a custom order 
-
-`compile_run:` allows you to compile the project, you must then indicate the target:  
+You can indicate the target:
 -65816  
 -6502  
 -huc6280  
@@ -21,4 +15,12 @@ Higueul has its own build system, a file named higueul_make.txt
 -80186  
 -AltairX  
 -RV32  
+
+`add_file:` allows you to add a file, they are separated by `;`   
+`add_folder:` allows you to add a folder, they are separated by `;`  
+
+`cmd_execute:` allows you to execute a custom order 
+
+`compile_run:` allows you to compile the projectand indicates the name of the binary
+
 
