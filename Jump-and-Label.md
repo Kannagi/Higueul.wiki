@@ -6,11 +6,11 @@ You can use them in your code, the labels do not create an error, but you can ha
 
 Example:
 ```
-jump label:;
+jump label:
 
 label:
 
-jump varptr;
+jump varptr
 
-.data.l label:;
+.data.l label:
 ```
