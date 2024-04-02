@@ -3,7 +3,7 @@ Higueul has its own build system, a file named higueul_make.txt
 `#` is used as a comment on a line
 
 `options:` allows you to indicate the options  
-- `-cycle` displays the estimated cycle shadow  
+- `-cycle` displays the estimated cycle  
 - `-debug` displays debug mode  
 - `-asm` create an out.asm file which contains the asm code  
 
