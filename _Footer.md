@@ -1,1 +1,1 @@
-Higueul language v0.20
+Higueul language v0.40
