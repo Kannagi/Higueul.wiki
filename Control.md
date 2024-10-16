@@ -23,5 +23,5 @@ do
 {
 
 }
-while 1 //infinite loop
+while 1 == 1 //infinite loop
 ```
