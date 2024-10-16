@@ -10,11 +10,11 @@ Higueul has its own build system, a file named higueul_make.txt
 You can indicate the target:  
 - 65816  
 - 6502  
+- 65C02  
 - huc6280  
 - z80  
 - 80186  
 - AltairX  
-- RV32  
 
 `add_file:` allows you to add a file, they are separated by `;`   
 `add_folder:` allows you to add a folder, they are separated by `;`  
