@@ -13,6 +13,6 @@ Example:
 .map.spm 0x00
 .map.lib 0x80
 
-.code 0x8000
 .org 0
+.code 0x8000
 ```
