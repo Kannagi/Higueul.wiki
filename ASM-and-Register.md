@@ -15,7 +15,7 @@ add t0,t1,t2
 
 lb t3,@mavar(zero)
 sub t0,t1,t3
-";
+"
 
-acc += 5;
+acc += 5
 ```
