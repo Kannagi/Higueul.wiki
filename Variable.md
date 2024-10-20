@@ -31,7 +31,7 @@ All variables by default are global, there is no stack.
 The variables stored in your functions will have the name `function_name.myvariable; ` 
 
 ```
-func void test:
+func test:
 {
 	uint8 var //global name is test.var
 }
