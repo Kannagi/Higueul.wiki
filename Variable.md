@@ -15,11 +15,11 @@ You can give what kind of variable you are using:
 
 Example :  
 ```C
-uint8 var,var2;
-spm uint16 var3,var4;
-lib uint32 var5,var6;
+uint8 var,var2
+spm uint16 var3,var4
+lib uint32 var5,var6
 
-register uint32 reg2,reg1;
+register uint32 reg2,reg1
 ```
 
 ## How to use it
@@ -33,6 +33,6 @@ The variables stored in your functions will have the name `function_name.myvaria
 ```
 func void test:
 {
-	uint8 var; //global name is test.var
+	uint8 var //global name is test.var
 }
 ```
