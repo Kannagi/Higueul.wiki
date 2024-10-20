@@ -27,8 +27,8 @@ With flag zero:
 
 If you use an operator, you can only put two values, otherwise only one with operator moves.
 ```
-var += 5;
-var1 = var2 + var3;
+var += 5
+var1 = var2 + var3
 if var1 == 2
 {
 
