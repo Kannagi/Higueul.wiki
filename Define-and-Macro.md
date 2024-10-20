@@ -8,7 +8,7 @@ Example:
 .define PI 3.14
 
 .macro
-acc = .arg1;
-var = .arg2;
+acc = .arg1
+var = .arg2
 .endmacro
 ```
